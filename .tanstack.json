@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "projectName": "bulletin-board-app",
+  "framework": "react",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "bun",
+  "chosenIntegrations": [
+    "cloudflare",
+    "tanstack-query",
+    "tanstack-form",
+    "drizzle",
+    "eslint",
+    "shadcn",
+    "trpc"
+  ]
+}
